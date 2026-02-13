@@ -101,8 +101,12 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="This is stage 1" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QYG-XH-g0X">
-                                <rect key="frame" x="76" y="270" width="240" height="48"/>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="blue-paper-pink" translatesAutoresizingMaskIntoConstraints="NO" id="31T-SJ-K9j">
+                                <rect key="frame" x="-168" y="-409" width="728" height="1671"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="This is stage 1" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QYG-XH-g0X">
+                                <rect key="frame" x="76" y="137" width="240" height="48"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="40"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
@@ -119,7 +123,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="vKY-dF-7VR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1065" y="-27"/>
+            <point key="canvasLocation" x="1064.885496183206" y="-27.464788732394368"/>
         </scene>
         <!--View Controller-->
         <scene sceneID="cgk-ds-Tt4">
@@ -129,8 +133,12 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="notebook-blue-wood-table" translatesAutoresizingMaskIntoConstraints="NO" id="xDM-Pq-IV0">
+                                <rect key="frame" x="-108" y="-52" width="608" height="904"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="This is stage 2" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sz7-wu-5No">
-                                <rect key="frame" x="100" y="288" width="245" height="48"/>
+                                <rect key="frame" x="74" y="167" width="245" height="48"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="40"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
@@ -139,15 +147,15 @@
                         <viewLayoutGuide key="safeArea" id="dwQ-le-9OC"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="sz7-wu-5No" firstAttribute="leading" secondItem="dwQ-le-9OC" secondAttribute="leading" constant="100" id="Pz9-U6-0si"/>
-                            <constraint firstItem="sz7-wu-5No" firstAttribute="top" secondItem="dwQ-le-9OC" secondAttribute="top" constant="170" id="VEj-Wh-oyd"/>
+                            <constraint firstItem="sz7-wu-5No" firstAttribute="leading" secondItem="dwQ-le-9OC" secondAttribute="leading" constant="74" id="Pz9-U6-0si"/>
+                            <constraint firstItem="sz7-wu-5No" firstAttribute="top" secondItem="dwQ-le-9OC" secondAttribute="top" constant="49" id="VEj-Wh-oyd"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="dui-A5-QMd"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="WQb-bQ-n4Z" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="131" y="710"/>
+            <point key="canvasLocation" x="130.53435114503816" y="709.85915492957747"/>
         </scene>
         <!--View Controller-->
         <scene sceneID="zVF-87-d5o">
@@ -157,8 +165,12 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Screenshot 2026-02-12 at 19-31-22 Card mockup bundle invitation set v1 Premium PSD" translatesAutoresizingMaskIntoConstraints="NO" id="fuE-6Z-rcL">
+                                <rect key="frame" x="-91" y="-289" width="654" height="1394"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="This is stage 3" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="r5R-2N-TCh">
-                                <rect key="frame" x="100" y="288" width="246" height="48"/>
+                                <rect key="frame" x="73" y="172" width="246" height="48"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="40"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
@@ -167,18 +179,21 @@
                         <viewLayoutGuide key="safeArea" id="QPx-0I-9G5"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="r5R-2N-TCh" firstAttribute="top" secondItem="QPx-0I-9G5" secondAttribute="top" constant="170" id="QUN-Np-D30"/>
-                            <constraint firstItem="r5R-2N-TCh" firstAttribute="leading" secondItem="QPx-0I-9G5" secondAttribute="leading" constant="100" id="pBh-Qy-YsO"/>
+                            <constraint firstItem="r5R-2N-TCh" firstAttribute="top" secondItem="QPx-0I-9G5" secondAttribute="top" constant="54" id="QUN-Np-D30"/>
+                            <constraint firstItem="r5R-2N-TCh" firstAttribute="leading" secondItem="QPx-0I-9G5" secondAttribute="leading" constant="73" id="pBh-Qy-YsO"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="WW0-8w-2UV"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="T45-nC-vK2" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1065" y="710"/>
+            <point key="canvasLocation" x="1064.885496183206" y="709.85915492957747"/>
         </scene>
     </scenes>
     <resources>
+        <image name="Screenshot 2026-02-12 at 19-31-22 Card mockup bundle invitation set v1 Premium PSD" width="161" height="217.5"/>
+        <image name="blue-paper-pink" width="1713.5" height="2570"/>
+        <image name="notebook-blue-wood-table" width="1416" height="2128"/>
         <image name="notes-cork" width="1239" height="1865.5"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
