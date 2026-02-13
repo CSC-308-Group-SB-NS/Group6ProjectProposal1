@@ -170,7 +170,7 @@
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="This is stage 3" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="r5R-2N-TCh">
-                                <rect key="frame" x="73" y="172" width="246" height="48"/>
+                                <rect key="frame" x="73" y="152" width="246" height="48"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="40"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
@@ -179,7 +179,7 @@
                         <viewLayoutGuide key="safeArea" id="QPx-0I-9G5"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="r5R-2N-TCh" firstAttribute="top" secondItem="QPx-0I-9G5" secondAttribute="top" constant="54" id="QUN-Np-D30"/>
+                            <constraint firstItem="r5R-2N-TCh" firstAttribute="top" secondItem="QPx-0I-9G5" secondAttribute="top" constant="34" id="QUN-Np-D30"/>
                             <constraint firstItem="r5R-2N-TCh" firstAttribute="leading" secondItem="QPx-0I-9G5" secondAttribute="leading" constant="73" id="pBh-Qy-YsO"/>
                         </constraints>
                     </view>
